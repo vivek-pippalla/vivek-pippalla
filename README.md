@@ -16,7 +16,6 @@ My approach is to make systems **correct before making them fast, observable bef
 - **Data engineering:** deterministic processing, entity resolution, lineage, reconciliation and recovery.
 - **Applied AI:** NLP, local LLMs, retrieval, evaluation and human-in-the-loop workflows.
 
-Previously interned at IIIT Hyderabad (Flask development) and Edunet Foundation / APSSDC (AI & ML).
 
 ## Selected engineering work
 
