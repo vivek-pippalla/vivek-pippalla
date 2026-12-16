@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
 <title id="title">Vivek Pippalla — Software Developer</title>
-<desc id="desc">Backend engineering, data systems and applied AI. The work we leave behind matters. The person we become in doing it matters more.</desc>
+<desc id="desc">Backend engineering, data systems and applied AI. Accept the unknown. Rise from the ruins. Rebuild brick by brick. Dream without limits, and never lose yourself along the way.</desc>
 <defs>
 <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#0b1529"/><stop offset="100%" stop-color="#132d39"/></linearGradient>
 <linearGradient id="accent"><stop stop-color="#55e6c8"/><stop offset="1" stop-color="#73a9ff"/></linearGradient>
@@ -17,5 +17,5 @@
 <rect x="58" y="235" width="156" height="3" rx="1.5" fill="url(#accent)"/>
 <path d="M58 273H1142" stroke="#91c3d7" stroke-opacity=".22"/>
 <text x="58" y="306" font-size="12" letter-spacing="2.5" font-family="Consolas,monospace" fill="#70c6c3">A PRINCIPLE TO BUILD BY</text>
-<text x="58" y="338" font-size="21" font-style="italic" font-family="Georgia,serif" fill="#e1e8f4">“The work we leave behind matters. The person we become in doing it matters more.”</text>
+<text x="58" y="330" font-size="22" font-style="italic" font-family="Georgia,serif" fill="#e1e8f4"><tspan x="58" y="330">“Accept the unknown. Rise from the ruins. Rebuild brick by brick.</tspan><tspan x="58" y="355">Dream without limits, and never lose yourself along the way.”</tspan></text>
 </svg>
